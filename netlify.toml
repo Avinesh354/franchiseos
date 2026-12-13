@@ -11,8 +11,7 @@
 # Replace the host with your own Render address.
 [[redirects]]
   from = "/api/*"
-  to = "https://YOUR-BACKEND.onrender.com/api/:splat"
-  status = 200
+  to = "https://franchiseos-api.onrender.com/api/:splat"  status = 200
   force = true
 
 [[redirects]]
