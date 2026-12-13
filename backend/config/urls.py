@@ -17,7 +17,5 @@ def health_check(request):
 
 
 urlpatterns = [
-    path("api/health/", health_check),
-    path("api/auth/", include("accounts.urls")),
-    path("api/", include("operations.urls")),
+        path("api/ping/", lambda request: __import__("django").http.HttpResponse("ok")),
 ]
