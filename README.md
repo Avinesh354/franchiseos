@@ -1,5 +1,7 @@
 # FranchiseOS
 
+**Live demo:** https://franchiseos-avinesh.netlify.app/ (click "owner" to try it)
+
 Multi-tenant GST billing and inventory system for franchise businesses.
 Django 5.2, Django REST Framework, React (Vite). MySQL locally, PostgreSQL on
 the hosted demo.
